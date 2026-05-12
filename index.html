@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailsec - Open Source Security Scanner Suite</title>
+    <meta name="description" content="Free, open source security scanners for Kubernetes, Terraform, Docker, and more.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Tailsec</div>
+            <ul class="nav-links">
+                <li><a href="#scanners">Scanners</a></li>
+                <li><a href="/docs/getting-started">Docs</a></li>
+                <li><a href="/docs/cli">CLI</a></li>
+                <li><a href="/docs/contribute">Contribute</a></li>
+                <li><a href="https://github.com/tailsec-com" class="github">GitHub</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Security scanning for everyone</h1>
+            <p>Free, open source scanners for Kubernetes, Terraform, Docker, secrets, dependencies, licenses, and more. Zero configuration needed.</p>
+            <div class="cta-buttons">
+                <a href="/docs/getting-started" class="btn-primary">Get Started</a>
+                <a href="#scanners" class="btn-secondary">See Scanners</a>
+            </div>
+            <div class="code-preview">
+                <pre><code>npx @tailsec/scan-k8s ./manifests</code></pre>
+            </div>
+        </section>
+
+        <section id="scanners" class="scanners">
+            <h2> scanners</h2>
+            <div class="scanner-grid">
+                <div class="scanner-card">
+                    <h3>Kubernetes</h3>
+                    <p>Find security issues in k8s manifests</p>
+                    <code>scan-k8s</code>
+                </div>
+                <div class="scanner-card">
+                    <h3>Terraform</h3>
+                    <p>Scan IaC for misconfigurations</p>
+                    <code>scan-terraform</code>
+                </div>
+                <div class="scanner-card">
+                    <h3>Docker</h3>
+                    <p>Dockerfile security best practices</p>
+                    <code>scan-docker</code>
+                </div>
+                <div class="scanner-card">
+                    <h3>Secrets</h3>
+                    <p>Detect secrets in code and configs</p>
+                    <code>scan-secrets</code>
+                </div>
+                <div class="scanner-card">
+                    <h3>Dependencies</h3>
+                    <p>Known vulnerability scanning</p>
+                    <code>scan-deps</code>
+                </div>
+                <div class="scanner-card">
+                    <h3>Licenses</h3>
+                    <p>License compliance checking</p>
+                    <code>scan-license</code>
+                </div>
+                <div class="scanner-card">
+                    <h3>CloudFormation</h3>
+                    <p>AWS CloudFormation scanning</p>
+                    <code>scan-cfn</code>
+                </div>
+                <div class="scanner-card">
+                    <h3>SAST</h3>
+                    <p>Advanced static analysis</p>
+                    <code>scan-sast</code>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <h3>Fast</h3>
+                <p>Parallel scanning, early exit on irrelevant files</p>
+            </div>
+            <div class="feature">
+                <h3>Accurate</h3>
+                <p>Low false positive rate, battle-tested rules</p>
+            </div>
+            <div class="feature">
+                <h3>Free</h3>
+                <p>MIT license, no paid tiers</p>
+            </div>
+            <div class="feature">
+                <h3>Extensible</h3>
+                <p>JSON-based rules, easy to contribute</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built by the community. MIT License.</p>
+        <p><a href="https://github.com/tailsec-com">GitHub</a> | <a href="/docs">Docs</a></p>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
